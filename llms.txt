@@ -1,6 +1,6 @@
 # DESIGN:OS
 
-> FREE design tools for AI coding agents by Jang Trịnh. All products are free and source-available under PolyForm Shield 1.0.0.
+> FREE design tools for AI coding agents by Jang Trịnh. All products are free. Most are source-available under PolyForm Shield 1.0.0; CX-Driven Design is MIT.
 
 ## Products
 
@@ -38,5 +38,5 @@ FREE and source-available under PolyForm Shield 1.0.0.
 
 ## Videos
 
-- [DESIGN:OS videos](https://jangtrinh.github.io/videos/): All channel videos for Studio, CLI, Bridge and 3D Blender with thumbnails and descriptions. Most are Vietnamese, with English terms.
+- [DESIGN:OS videos](https://jangtrinh.github.io/videos/): All channel videos for Studio, CLI, Bridge, 3D Blender, Origami and CX-Driven Design, plus free browser games, with thumbnails and descriptions. Most are Vietnamese, with English terms.
 - [design:os by Jang on YouTube](https://www.youtube.com/@designosbyjang): the channel.

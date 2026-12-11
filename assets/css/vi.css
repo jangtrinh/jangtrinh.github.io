@@ -1,0 +1,147 @@
+.vi h1 {
+  margin: 0 0 var(--space-16);
+  font-weight: 800;
+  font-size: clamp(2rem, 8vw, 4.5rem);
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.vi .kicker {
+  margin: 0 0 var(--space-24);
+  max-width: 62ch;
+  color: var(--text-2);
+}
+
+.vi h2 {
+  margin: var(--space-48) 0 var(--space-12);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.vi h3 {
+  margin: var(--space-32) 0 var(--space-12);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.vi h4 {
+  margin: 0 0 var(--space-8);
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.vi p,
+.vi li {
+  max-width: 68ch;
+  color: var(--text-2);
+}
+
+.vi p { margin: 0 0 var(--space-12); }
+
+.vi ol,
+.vi ul.plain {
+  margin: 0 0 var(--space-16);
+  padding-left: 1.25rem;
+}
+
+.vi li { margin: 0 0 var(--space-8); }
+
+.vi .toc {
+  margin: 0 0 var(--space-32);
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border);
+}
+
+.vi .toc a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+}
+
+.vi .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  margin-top: var(--space-8);
+}
+
+.vi .actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-full);
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.vi .item {
+  padding-block: var(--space-24);
+  border-top: 1px solid var(--border);
+}
+
+.vi .group-end { border-bottom: 1px solid var(--border); }
+
+.vi table {
+  width: 100%;
+  max-width: 68ch;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: var(--space-16) 0 var(--space-24);
+}
+
+.vi caption {
+  margin-bottom: var(--space-8);
+  text-align: left;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.vi th,
+.vi td {
+  padding: var(--space-12) var(--space-12) var(--space-12) 0;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.vi th {
+  width: 34%;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.vi td { color: var(--text-2); }
+
+@media (hover: hover) and (pointer: fine) {
+  .vi .actions a:hover,
+  .vi .toc a:hover {
+    background-color: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vi .actions a,
+  .vi .toc a { transition: none; }
+}

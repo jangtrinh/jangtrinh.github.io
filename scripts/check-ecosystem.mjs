@@ -11,6 +11,7 @@ const SHIELD_PHRASE = "source-available (PolyForm Shield";
 const MCP_LOGO = "assets/logos/mcp-bridge-go.webp";
 const HUB_HOME = "https://jangtrinh.github.io/";
 const HUB_VIDEOS = "https://jangtrinh.github.io/videos/";
+const HUB_VI = "https://jangtrinh.github.io/vi/";
 const NAV_ARIA_LABEL = "Primary";
 const ECOSYSTEM_LABELLEDBY = "ecosystem-title";
 const SHIELD_LICENSE = "https://polyformproject.org/licenses/shield/1.0.0/";
@@ -541,7 +542,7 @@ function checkLlmsCounts(llms, expectedProducts, expectedEco) {
   return items;
 }
 
-function checkImg(row, expectedSrc, label) {
+function checkImg(row, expectedSrc, label, expectedAlt) {
   const imgs = row.imgs;
   if (imgs.length !== 1) fail("AC-E8", `${label} has ${imgs.length} img, expected 1`);
   for (const img of imgs) {
@@ -550,7 +551,9 @@ function checkImg(row, expectedSrc, label) {
   if (imgs.length !== 1) return;
   const img = imgs[0];
   if (img.src !== expectedSrc) fail("AC-E8", `${label} img src ${img.src || "missing"}, expected ${expectedSrc}`);
-  if (img.alt !== "") fail("AC-E8", `${label} img alt is ${img.alt == null ? "missing" : `"${img.alt}"`}`);
+  if ((img.alt || "") !== expectedAlt) {
+    fail("AC-E8", `${label} img alt is ${show(img.alt || "")}, expected ${show(expectedAlt)}`);
+  }
   const width = img.width || "";
   const height = img.height || "";
   if (!/^\d+$/.test(width) || !/^\d+$/.test(height) || Number(width) !== Number(height) || Number(width) === 0) {
@@ -565,7 +568,8 @@ function checkMarks(flagshipLive, flagshipSnapshot, ecoLive, catalog, sources) {
     const count = Math.min(flagshipLive.length, flagshipSnapshot.length);
     for (let index = 0; index < count; index++) {
       const expected = expectedFlagshipLogo(flagshipSnapshot[index]);
-      checkImg(flagshipLive[index], expected, flagshipSnapshot[index].name || `flagship ${index + 1}`);
+      const flagshipName = flagshipSnapshot[index].name || `flagship ${index + 1}`;
+      checkImg(flagshipLive[index], expected, flagshipName, `${flagshipName} logo`);
     }
   }
   if (ecoLive && catalog) {
@@ -573,7 +577,7 @@ function checkMarks(flagshipLive, flagshipSnapshot, ecoLive, catalog, sources) {
     for (let index = 0; index < count; index++) {
       const entry = catalog[index];
       if (!entry || typeof entry.repo !== "string") continue;
-      checkImg(ecoLive[index], `assets/logos/${entry.repo}.webp`, `row ${entry.n}`);
+      checkImg(ecoLive[index], `assets/logos/${entry.repo}.webp`, `row ${entry.n}`, `${entry.name} logo`);
     }
   }
   if (sources == null || !catalog) return;
@@ -648,7 +652,7 @@ function checkSitemap(xml, catalog, flagship) {
   if (xml == null) return;
   const locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((match) => match[1]);
   stats.sitemap = locs.length;
-  const expected = new Set([HUB_HOME, HUB_VIDEOS]);
+  const expected = new Set([HUB_HOME, HUB_VIDEOS, HUB_VI]);
   if (Array.isArray(flagship)) {
     for (const row of flagship) {
       for (const link of (row && row.links) || []) {

@@ -40,3 +40,7 @@ FREE and source-available under PolyForm Shield 1.0.0.
 
 - [DESIGN:OS videos](https://jangtrinh.github.io/videos/): All channel videos for Studio, CLI, Bridge and 3D Blender with thumbnails and descriptions. Most are Vietnamese, with English terms.
 - [design:os by Jang on YouTube](https://www.youtube.com/@designosbyjang): the channel.
+
+## Vietnamese
+
+- [design:os là gì?](https://jangtrinh.github.io/vi/): Vietnamese page for the hub: what design:os is, one line per product, how to try it, limits and FAQ. Every product is free and source-available (PolyForm Shield).

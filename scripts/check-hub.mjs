@@ -220,7 +220,8 @@ function extraAllowed(inner) {
 }
 
 function expectedCurrentHref(pathname) {
-  if (pathname === "/") return "/#products";
+  // /vi/ is the Vietnamese home, so Products stays current, same as /.
+  if (pathname === "/" || pathname === "/vi" || pathname === "/vi/") return "/#products";
   if (pathname === "/videos" || pathname === "/videos/") return "/videos/";
   return pathname || "";
 }

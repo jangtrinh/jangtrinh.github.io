@@ -1,0 +1,390 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>design:os là gì? Công cụ thiết kế miễn phí cho AI</title>
+<meta name="description" content="design:os là gì: bộ công cụ thiết kế miễn phí, source-available (PolyForm Shield), cho AI coding agent. Jang Trịnh. Không bán gì. Danh sách sản phẩm, cách dùng thử và giới hạn.">
+<link rel="canonical" href="https://jangtrinh.github.io/vi/">
+<link rel="alternate" hreflang="en" href="https://jangtrinh.github.io/">
+<link rel="alternate" hreflang="vi" href="https://jangtrinh.github.io/vi/">
+<link rel="alternate" hreflang="x-default" href="https://jangtrinh.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="design:os">
+<meta property="og:url" content="https://jangtrinh.github.io/vi/">
+<meta property="og:title" content="design:os là gì? Công cụ thiết kế miễn phí cho AI">
+<meta property="og:description" content="design:os là bộ công cụ thiết kế miễn phí, source-available (PolyForm Shield), cho AI coding agent. Không bán gì.">
+<meta name="author" content="Jang Trịnh">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://jangtrinh.github.io/vi/#webpage",
+   "url": "https://jangtrinh.github.io/vi/",
+   "name": "design:os là gì? Công cụ thiết kế miễn phí cho AI",
+   "description": "design:os là bộ công cụ thiết kế miễn phí, source-available (PolyForm Shield), cho AI coding agent. Không bán gì.",
+   "inLanguage": "vi",
+   "dateModified": "2026-12-11",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "design:os",
+    "url": "https://jangtrinh.github.io/"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Jang Trịnh",
+    "url": "https://github.com/jangtrinh"
+   },
+   "breadcrumb": {
+    "@id": "https://jangtrinh.github.io/vi/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://jangtrinh.github.io/vi/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "design:os",
+     "item": "https://jangtrinh.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tiếng Việt",
+     "item": "https://jangtrinh.github.io/vi/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "vi",
+   "dateModified": "2026-12-11",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "design:os là gì?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "design:os là bộ công cụ thiết kế miễn phí cho AI coding agent, do Jang Trịnh làm. Trang này liệt kê từng sản phẩm. Mọi sản phẩm đều miễn phí và source-available (PolyForm Shield 1.0.0). Không bán gì."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "design:os có miễn phí không?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Có. Mọi sản phẩm đều miễn phí. Không bán gì, và hub này không có bước thanh toán."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "design:os dùng giấy phép gì?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Giấy phép ghi trên hub là source-available (PolyForm Shield 1.0.0). Trang này không diễn giải điều khoản giấy phép."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "design:os hoạt động với coding agent thế nào?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Các công cụ làm cho agent như Claude Code, Codex, Cursor và Antigravity. Studio có MCP server và Dev Mode xuất code, đọc và ghi file .fig. CLI nhận mô tả giao diện bằng lời và trả về đầu ra web, SwiftUI và tương thích Figma, có deterministic gates. Bridge để Claude Code, Codex hoặc shell agent đọc và sửa file thiết kế đang mở, qua WebSocket local, một bước undo mỗi thay đổi, không cần seat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Làm sao để dùng thử design:os?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Chọn một sản phẩm trong danh sách. Mở GitHub của sản phẩm đó. Nếu hub có trang tài liệu thì mở trang đó. Làm theo hướng dẫn trong repo. Hub này không ghi một lệnh cài đặt chung cho mọi sản phẩm. Video nằm ở trang Videos, phần lớn bằng tiếng Việt, kèm thuật ngữ tiếng Anh."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "design:os có giới hạn nào được hub ghi nhận?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hub chỉ ghi những gì từng trang đã nêu. mcp-bridge-go chạy trên macOS với IDE AI dạng Electron (Antigravity, Cursor, Windsurf). multi-AI-profile chạy trên macOS và dùng clone APFS. System One chạy on-device trên Apple Silicon, kèm cloud triage fallback. Agent Teacher dùng Python và không gọi model. DESIGN:OS Vietnamese chạy offline và không telemetry. Origami chỉ dùng Python stdlib. Bridge dùng WebSocket local, một bước undo mỗi thay đổi, không cần seat. Một số repo chỉ có GitHub, chưa có trang tài liệu trên hub: mcp-bridge-go, DESIGN:OS Skills, mcpop và Orchestration System by Jang. OPAH ONE là sản phẩm hư cấu. Contour House là thương hiệu hư cấu. Pipeline của hai showcase đó là thật."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Có bản tiếng Anh không?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Có. Bản tiếng Anh là hub design:os. Trang này là bản tiếng Việt của cùng hub đó."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cstyle%3Erect%7Bfill:%23f4f4f5%7D%40media (prefers-color-scheme:light)%7Brect%7Bfill:%2309090b%7D%7D%3C/style%3E%3Crect x='6' y='3' width='4' height='4'/%3E%3Crect x='6' y='9' width='4' height='4'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/be-vietnam-pro-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/be-vietnam-pro-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/hub.css">
+<link rel="stylesheet" href="/assets/css/vi.css">
+</head>
+<body>
+  <a class="skip" href="#content">Tới nội dung</a>
+<!-- hub:header -->
+<header class="site">
+  <a class="mark" href="/">DESIGN<span class="colon">:</span>OS</a>
+  <nav aria-label="Primary">
+    <a href="/#products" aria-current="page">Products</a>
+    <a href="/videos/">Videos</a>
+    <a href="/#ecosystem">Ecosystem</a>
+  </nav>
+</header>
+<!-- /hub:header -->
+  <main class="vi" id="content">
+    <h1>design:os là gì?</h1>
+    <p class="kicker">design:os là bộ công cụ thiết kế miễn phí cho AI coding agent (Claude Code, Codex, Cursor, Antigravity), do Jang Trịnh làm. Trang này giải thích design:os là gì và liệt kê từng sản phẩm, một dòng và một đường dẫn. Mọi sản phẩm đều miễn phí và source-available (PolyForm Shield 1.0.0). Không bán gì.</p>
+    <div class="actions"><a href="/">English</a></div>
+    <p>Cập nhật <time datetime="2026-12-11">11 tháng 12 năm 2026</time>.</p>
+
+    <h2>Mục lục</h2>
+    <ol class="toc">
+      <li><a href="#la-gi">design:os là gì?</a></li>
+      <li><a href="#agent">design:os hoạt động với coding agent thế nào?</a></li>
+      <li><a href="#mien-phi">design:os có miễn phí không?</a></li>
+      <li><a href="#san-pham">design:os gồm những sản phẩm nào?</a></li>
+      <li><a href="#dung-thu">Dùng thử design:os thế nào?</a></li>
+      <li><a href="#gioi-han">design:os có giới hạn gì?</a></li>
+      <li><a href="#faq">Câu hỏi thường gặp về design:os</a></li>
+    </ol>
+
+    <h2 id="la-gi">design:os là gì?</h2>
+    <p>design:os là hub các công cụ thiết kế miễn phí cho AI coding agent. Tên trên trang tiếng Anh là DESIGN:OS. Người làm là Jang Trịnh. Trang hub liệt kê sản phẩm chính, phần còn lại của hệ sinh thái, vài công cụ miễn phí khác của Jang, và các trang showcase dựng bằng design:os.</p>
+    <p>Đây không phải một ứng dụng duy nhất. Mỗi mục là một repo riêng. Repo nào có trang tài liệu thì hub dẫn tới trang đó. Repo nào chưa có trang tài liệu thì hub chỉ dẫn tới GitHub.</p>
+    <ul class="plain">
+      <li>Miễn phí. Không bán gì.</li>
+      <li>Giấy phép trên hub: source-available (PolyForm Shield 1.0.0).</li>
+      <li>Dành cho AI coding agent: Claude Code, Codex, Cursor, Antigravity.</li>
+      <li>Studio đọc và ghi file .fig, có MCP server và Dev Mode xuất code.</li>
+      <li>CLI nhận mô tả bằng lời, có deterministic gates.</li>
+      <li>Bridge để agent đọc và sửa file thiết kế đang mở.</li>
+    </ul>
+
+    <h2 id="agent">design:os hoạt động với coding agent thế nào?</h2>
+    <p>Các công cụ làm cho agent như Claude Code, Codex, Cursor và Antigravity. Ba sản phẩm đầu mô tả cách làm việc với agent ngay trên hub.</p>
+    <h3>Studio</h3>
+    <p>DESIGN:OS Studio là studio thiết kế giao diện gốc, tăng tốc GPU, viết bằng Rust. Studio có MCP server và Dev Mode xuất code. Studio đọc và ghi file .fig.</p>
+    <h3>CLI</h3>
+    <p>DESIGN:OS CLI là CLI thiết kế cho Claude Code, Codex và Antigravity. Bạn mô tả giao diện bằng lời thường. CLI trả về đầu ra web, SwiftUI và đầu ra tương thích Figma, ở mức production-grade, được kiểm bằng deterministic gates.</p>
+    <h3>Bridge</h3>
+    <p>DESIGN:OS Bridge là plugin và CLI. Claude Code, Codex hoặc shell agent bất kỳ có thể đọc và sửa file thiết kế đang mở. Bridge dùng được với Figma, kể cả gói Free. Kết nối là WebSocket local. Mỗi thay đổi là một bước undo. Không cần seat.</p>
+    <p>Các mục khác trên hub cũng dành cho agent: MCP server, agent skills, knowledge pack, voice agent, generative UI, và hệ thống giao việc. Chi tiết từng mục nằm ở danh sách bên dưới, đúng một dòng như hub tiếng Anh đã ghi.</p>
+
+    <h2 id="mien-phi">design:os có miễn phí không?</h2>
+    <p>Có. Mọi sản phẩm đều miễn phí. Không bán gì. Hub không có giá, không có gói trả phí, và không có bước thanh toán.</p>
+    <table>
+      <caption>design:os, những gì hub ghi rõ</caption>
+      <tbody>
+        <tr><th scope="row">Giá</th><td>Miễn phí. Không bán gì.</td></tr>
+        <tr><th scope="row">Giấy phép</th><td>source-available (PolyForm Shield 1.0.0)</td></tr>
+        <tr><th scope="row">Dành cho</th><td>AI coding agent: Claude Code, Codex, Cursor, Antigravity</td></tr>
+        <tr><th scope="row">Tác giả</th><td>Jang Trịnh</td></tr>
+        <tr><th scope="row">Ngôn ngữ trang</th><td>Tiếng Anh trên hub, tiếng Việt tại trang này</td></tr>
+      </tbody>
+    </table>
+    <p>Giấy phép ghi trên hub là source-available (PolyForm Shield 1.0.0). Trang này không diễn giải điều khoản giấy phép. Hãy đọc giấy phép trong từng repo nếu bạn cần điều khoản đầy đủ.</p>
+
+    <h2 id="san-pham">design:os gồm những sản phẩm nào?</h2>
+    <p>Mỗi dòng dưới đây lấy từ mô tả trên hub tiếng Anh. Không thêm tính năng ngoài những gì trang đó đã ghi.</p>
+
+    <h3>Sản phẩm chính</h3>
+    <article class="item" id="studio">
+      <h4>DESIGN:OS Studio</h4>
+      <p>Studio thiết kế giao diện gốc, tăng tốc GPU, viết bằng Rust, có MCP server và Dev Mode xuất code. Đọc và ghi file .fig.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-studio/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-studio">GitHub</a></div>
+    </article>
+    <article class="item" id="cli">
+      <h4>DESIGN:OS CLI</h4>
+      <p>CLI thiết kế cho Claude Code, Codex và Antigravity: mô tả giao diện bằng lời thường, nhận đầu ra web, SwiftUI và tương thích Figma, ở mức production-grade, được kiểm bằng deterministic gates.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os">GitHub</a></div>
+    </article>
+    <article class="item" id="bridge">
+      <h4>DESIGN:OS Bridge</h4>
+      <p>Plugin và CLI để Claude Code, Codex hoặc shell agent bất kỳ đọc và sửa file thiết kế đang mở. Dùng được với Figma, kể cả gói Free. WebSocket local, một bước undo mỗi thay đổi, không cần seat.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-figma-plugin/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-figma-plugin">GitHub</a></div>
+    </article>
+    <article class="item" id="mcp-bridge-go">
+      <h4>mcp-bridge-go</h4>
+      <p>MCP server viết bằng Go (stdio). Gửi prompt tới IDE AI dạng Electron trên macOS (Antigravity, Cursor, Windsurf) và trả về git diff của workspace.</p>
+      <div class="actions"><a href="https://github.com/jangtrinh/mcp-bridge-go">GitHub</a></div>
+    </article>
+    <article class="item" id="svg-animation">
+      <h4>DESIGN:OS SVG Animation</h4>
+      <p>Pipeline animation vector tất định và video 1080p 60fps cho AI coding agent, với Motion IR compiler và cổng kiểm định.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-svg-animation/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-svg-animation">GitHub</a></div>
+    </article>
+    <article class="item" id="code2flow">
+      <h4>DESIGN:OS Code2Flow</h4>
+      <p>CLI chạy local. Biến codebase Next.js, React Router, Expo, SwiftUI, Flutter hoặc Compose thành bản đồ user flow và báo cáo lỗ hổng UX.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-code2flow/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-code2flow">GitHub</a></div>
+    </article>
+    <article class="item group-end" id="blender">
+      <h4>DESIGN:OS 3D Blender</h4>
+      <p>Hệ thống AI agent cho Blender 5.2: agent skills, knowledge base bpy đã kiểm chứng, execution contract và cổng sản xuất cho chi tiết in 3D. Có trên MCP Registry chính thức.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-3d-blender/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-3d-blender">GitHub</a></div>
+    </article>
+
+    <h3>Công cụ và thư viện</h3>
+    <p>Phần này trên hub tiếng Anh ghi: miễn phí và source-available (PolyForm Shield 1.0.0), gồm các repo DESIGN:OS còn lại và công cụ miễn phí khác của Jang. Nhóm dưới đây là công cụ và thư viện.</p>
+    <article class="item" id="vietnamese">
+      <h4>DESIGN:OS Vietnamese</h4>
+      <p>Linter câu chữ tiếng Việt, chạy offline, cộng 16 agent skills cho Claude Code, Codex, Gemini CLI và Antigravity. Không telemetry.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-vietnamese/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-vietnamese">GitHub</a></div>
+    </article>
+    <article class="item" id="skills">
+      <h4>DESIGN:OS Skills</h4>
+      <p>32 agent skills miễn phí của bộ công cụ, nằm trong một thư mục bạn copy vào Claude Code, Codex hoặc Cursor.</p>
+      <div class="actions"><a href="https://github.com/jangtrinh/design-os-skills-pack">GitHub</a></div>
+    </article>
+    <article class="item" id="knowledge-builder">
+      <h4>DESIGN:OS Knowledge Builder</h4>
+      <p>Knowledge pack theo ontology: claim có nguồn kiểm được, và cổng dừng dựa trên ledger cho coding agent.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-knowledge-builder/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-knowledge-builder">GitHub</a></div>
+    </article>
+    <article class="item" id="agent-teacher">
+      <h4>DESIGN:OS Agent Teacher</h4>
+      <p>Thư viện pedagogy chấm theo mức chứng cứ, và buổi tập giảng local trên các case phân số đã viết sẵn. Python, không gọi model.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-pedagogy/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-pedagogy">GitHub</a></div>
+    </article>
+    <article class="item" id="voice-ux">
+      <h4>DESIGN:OS Voice UX</h4>
+      <p>Handbook, state machine cho barge-in, ngân sách độ trễ và rubric audit cho voice agent thời gian thực.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-voice-ux/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-voice-ux">GitHub</a></div>
+    </article>
+    <article class="item" id="generative-ui">
+      <h4>DESIGN:OS Generative UI</h4>
+      <p>Runtime hình ảnh stream-first cho agent: DOM reconciliation 60fps, sanitizer HTML dạng stream, và cầu nối widget WebGL/Canvas.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-generative-ui/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-generative-ui">GitHub</a></div>
+    </article>
+    <article class="item" id="system-one">
+      <h4>DESIGN:OS System One</h4>
+      <p>Phán đoán đã hiệu chuẩn, dưới 10ms, cho agent. Chạy on-device trên Apple Silicon, kèm cloud triage fallback.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-system-one/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-system-one">GitHub</a></div>
+    </article>
+    <article class="item" id="apple">
+      <h4>DESIGN:OS Apple</h4>
+      <p>Hệ component gốc Swift 6.2 và SwiftUI, với adaptive color engine cho iOS 26, iPadOS 26 và macOS 26.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-apple/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-apple">GitHub</a></div>
+    </article>
+    <article class="item" id="github-pages">
+      <h4>DESIGN:OS GitHub Pages</h4>
+      <p>Công cụ dựng GitHub Pages không phụ thuộc thư viện ngoài, với bộ kiểm 10 cổng cho SEO, AEO và GEO, dùng cho repo và hồ sơ developer.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-github-page/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-github-page">GitHub</a></div>
+    </article>
+    <article class="item" id="origami">
+      <h4>DESIGN:OS Origami</h4>
+      <p>Dieline bao bì parametric, kiểm khả năng gấp, PDF và DXF in spot-color, và xem trước nếp gấp 3D. Chỉ dùng Python stdlib.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-origami/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-origami">GitHub</a></div>
+    </article>
+    <article class="item group-end" id="robotics">
+      <h4>DESIGN:OS Robotics</h4>
+      <p>Công cụ phía host cho robot giọng nói ESP32-S3: mặt Mochi-21 procedural, spring solver 60 fps và health probe không reset. Miễn phí và source-available (PolyForm Shield).</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-robotics/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-robotics">GitHub</a></div>
+    </article>
+
+    <h3>Công cụ miễn phí khác của Jang</h3>
+    <article class="item" id="mcpop">
+      <h4>mcpop</h4>
+      <p>Proxy quan sát và bắt lỗi im cho MCP server: gắn cờ retry loop, lệch schema và lời gọi tool chậm. Một binary Go, dashboard chạy local.</p>
+      <div class="actions"><a href="https://github.com/jangtrinh/mcpop">GitHub</a></div>
+    </article>
+    <article class="item" id="multi-ai-profile">
+      <h4>multi-AI-profile</h4>
+      <p>Chạy nhiều tài khoản Claude, Antigravity, Codex, Grok, Cursor và Windsurf tách biệt trên macOS, mỗi tài khoản một cấu hình MCP và CLI. Clone APFS tức thì, không telemetry.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/multi-AI-profile/">Tài liệu</a><a href="https://github.com/jangtrinh/multi-AI-profile">GitHub</a></div>
+    </article>
+    <article class="item" id="orchestration">
+      <h4>Orchestration System by Jang</h4>
+      <p>Hệ thống mang đi được để giao việc cho AI agent mà vẫn giữ quyền kiểm: dispatch contract, capability routing và kiểm chứng độc lập. Chạy trên mọi agent runtime.</p>
+      <div class="actions"><a href="https://github.com/jangtrinh/orchestration-system-by-jang">GitHub</a></div>
+    </article>
+    <article class="item group-end" id="oi-browser">
+      <h4>Ổi Browser</h4>
+      <p>Trình duyệt AI local-first (v1.0.0), chín domain companion và bộ nhớ Markdown. Chạy trên AI CLI đã cài, không telemetry lên cloud.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/oi-browser/">Tài liệu</a><a href="https://github.com/jangtrinh/oi-browser">GitHub</a></div>
+    </article>
+
+    <h3>Dựng bằng design:os</h3>
+    <article class="item" id="opah-one">
+      <h4>OPAH ONE</h4>
+      <p>Trang sản phẩm scrub theo scroll, 343 khung WebP và tour exploded-view. Sản phẩm hư cấu, pipeline thật.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-drone-showcase/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-drone-showcase">GitHub</a></div>
+    </article>
+    <article class="item" id="contour-house">
+      <h4>Contour House</h4>
+      <p>Trang dịch vụ cho một studio kiến trúc hư cấu, có parallax GSAP. Thương hiệu hư cấu, pipeline thật.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/design-os-rill-architecture/">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-rill-architecture">GitHub</a></div>
+    </article>
+    <article class="item" id="robotic-arm">
+      <h4>Robotic Arm</h4>
+      <p>Showcase kể chuyện 3D theo scroll, kiểu anime.js, điều khiển bằng một giá trị scroll.</p>
+      <div class="actions"><a href="https://design-os-animejs.vercel.app">Tài liệu</a><a href="https://github.com/jangtrinh/design-os-animejs">GitHub</a></div>
+    </article>
+    <article class="item group-end" id="aura">
+      <h4>AURA</h4>
+      <p>Trang sản phẩm điện ảnh scrub theo scroll, với phim exploded-view 2K do DESIGN:OS tạo.</p>
+      <div class="actions"><a href="https://jangtrinh.github.io/aura-scrollcinema-demo/">Tài liệu</a><a href="https://github.com/jangtrinh/aura-scrollcinema-demo">GitHub</a></div>
+    </article>
+
+    <h2 id="dung-thu">Dùng thử design:os thế nào?</h2>
+    <p>Hub này không ghi một lệnh cài đặt chung cho mọi sản phẩm. Cách cài nằm trong từng repo.</p>
+    <ol>
+      <li>Chọn một sản phẩm trong danh sách phía trên.</li>
+      <li>Mở GitHub của sản phẩm đó.</li>
+      <li>Nếu mục đó có nút Tài liệu, mở trang tài liệu. mcp-bridge-go, DESIGN:OS Skills, mcpop và Orchestration System by Jang chỉ có GitHub trên hub.</li>
+      <li>Làm theo hướng dẫn trong repo đó. Hub không có bước thanh toán, vì không bán gì.</li>
+      <li>Xem video trên trang Videos. Phần lớn video bằng tiếng Việt, kèm thuật ngữ tiếng Anh. Kênh YouTube là design:os by Jang.</li>
+    </ol>
+    <div class="actions"><a href="/videos/">Videos</a><a href="https://www.youtube.com/@designosbyjang">YouTube</a><a href="https://github.com/jangtrinh">GitHub của Jang</a></div>
+
+    <h2 id="gioi-han">design:os có giới hạn gì?</h2>
+    <p>Những giới hạn dưới đây là điều hub đã viết, không phải suy đoán thêm nền tảng. Nếu một hệ điều hành không được nêu, trang này không khẳng định nó chạy hay không chạy.</p>
+    <ul class="plain">
+      <li>Không bán. Không có giá trên hub.</li>
+      <li>Giấy phép ghi là source-available (PolyForm Shield 1.0.0). Trang này không diễn giải điều khoản.</li>
+      <li>Bridge: WebSocket local, một bước undo mỗi thay đổi, không cần seat. Dùng được với Figma, kể cả gói Free.</li>
+      <li>mcp-bridge-go: macOS, IDE AI dạng Electron (Antigravity, Cursor, Windsurf). Hub chưa có trang tài liệu, chỉ có GitHub.</li>
+      <li>multi-AI-profile: macOS, clone APFS, không telemetry.</li>
+      <li>System One: on-device trên Apple Silicon, kèm cloud triage fallback.</li>
+      <li>Agent Teacher: Python, không gọi model.</li>
+      <li>DESIGN:OS Vietnamese: offline, không telemetry.</li>
+      <li>Origami: chỉ Python stdlib.</li>
+      <li>Ổi Browser: local-first, chạy trên AI CLI đã cài, không telemetry lên cloud. Phiên bản ghi trên hub là v1.0.0.</li>
+      <li>DESIGN:OS Skills, mcpop và Orchestration System by Jang: hub chỉ dẫn GitHub, không có trang tài liệu.</li>
+      <li>OPAH ONE là sản phẩm hư cấu, pipeline thật. Contour House là thương hiệu hư cấu, pipeline thật.</li>
+      <li>Robotic Arm có trang tài liệu trên một URL Vercel, không phải trên jangtrinh.github.io. Repo vẫn là GitHub.</li>
+      <li>Video trên trang Videos: phần lớn bằng tiếng Việt, kèm thuật ngữ tiếng Anh. Trình phát YouTube chỉ tải khi bạn bấm play.</li>
+    </ul>
+
+    <h2 id="faq">Câu hỏi thường gặp về design:os</h2>
+    <h3>design:os là gì?</h3>
+    <p>design:os là bộ công cụ thiết kế miễn phí cho AI coding agent, do Jang Trịnh làm. Trang này liệt kê từng sản phẩm. Mọi sản phẩm đều miễn phí và source-available (PolyForm Shield 1.0.0). Không bán gì.</p>
+    <h3>design:os có miễn phí không?</h3>
+    <p>Có. Mọi sản phẩm đều miễn phí. Không bán gì, và hub này không có bước thanh toán.</p>
+    <h3>design:os dùng giấy phép gì?</h3>
+    <p>Giấy phép ghi trên hub là source-available (PolyForm Shield 1.0.0). Trang này không diễn giải điều khoản giấy phép.</p>
+    <h3>design:os hoạt động với coding agent thế nào?</h3>
+    <p>Các công cụ làm cho agent như Claude Code, Codex, Cursor và Antigravity. Studio có MCP server và Dev Mode xuất code, đọc và ghi file .fig. CLI nhận mô tả giao diện bằng lời và trả về đầu ra web, SwiftUI và tương thích Figma, có deterministic gates. Bridge để Claude Code, Codex hoặc shell agent đọc và sửa file thiết kế đang mở, qua WebSocket local, một bước undo mỗi thay đổi, không cần seat.</p>
+    <h3>Làm sao để dùng thử design:os?</h3>
+    <p>Chọn một sản phẩm trong danh sách. Mở GitHub của sản phẩm đó. Nếu hub có trang tài liệu thì mở trang đó. Làm theo hướng dẫn trong repo. Hub này không ghi một lệnh cài đặt chung cho mọi sản phẩm. Video nằm ở trang Videos, phần lớn bằng tiếng Việt, kèm thuật ngữ tiếng Anh.</p>
+    <h3>design:os có giới hạn nào được hub ghi nhận?</h3>
+    <p>Hub chỉ ghi những gì từng trang đã nêu. mcp-bridge-go chạy trên macOS với IDE AI dạng Electron (Antigravity, Cursor, Windsurf). multi-AI-profile chạy trên macOS và dùng clone APFS. System One chạy on-device trên Apple Silicon, kèm cloud triage fallback. Agent Teacher dùng Python và không gọi model. DESIGN:OS Vietnamese chạy offline và không telemetry. Origami chỉ dùng Python stdlib. Bridge dùng WebSocket local, một bước undo mỗi thay đổi, không cần seat. Một số repo chỉ có GitHub, chưa có trang tài liệu trên hub: mcp-bridge-go, DESIGN:OS Skills, mcpop và Orchestration System by Jang. OPAH ONE là sản phẩm hư cấu. Contour House là thương hiệu hư cấu. Pipeline của hai showcase đó là thật.</p>
+    <h3>Có bản tiếng Anh không?</h3>
+    <p>Có. Bản tiếng Anh là hub design:os. Trang này là bản tiếng Việt của cùng hub đó.</p>
+  </main>
+<!-- hub:footer -->
+<footer>By Jang Trịnh · <a href="https://github.com/jangtrinh">github.com/jangtrinh</a><!-- hub:footer-extra --> · <a href="/">English</a><!-- /hub:footer-extra --> · FREE · source-available (PolyForm Shield 1.0.0) · <a href="/llms.txt">llms.txt</a></footer>
+<!-- /hub:footer -->
+</body>
+</html>
